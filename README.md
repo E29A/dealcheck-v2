@@ -1,8 +1,8 @@
 # DealCheck — Black Friday 2026, checked live
 
-[![make.fun](https://make.fun/api/badge/competition/black-friday-deal-finder-01)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![make.fun](https://make.fun/api/badge/rank/black-friday-deal-finder-01)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![make.fun](https://make.fun/api/badge/reward/black-friday-deal-finder-01)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/E29A/dealcheck-v2/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/E29A/dealcheck-v2/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 55 real Black Friday 2026 deals, each checked at its store on Nov 28, 2026, with an
 honest verdict on whether it is really a deal.
